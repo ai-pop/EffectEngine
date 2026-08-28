@@ -1,0 +1,25 @@
+# ---- Java / ForgeGradle
+.gradle
+build/
+out/
+run/
+run-server/run/
+*.class
+
+# ---- Eclipse/IDEA
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# ---- Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+editor/build/
+editor/dist/
+editor/shots*/
+*.log
